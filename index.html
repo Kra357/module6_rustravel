@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rus Travel</title>
+  <link rel="preload" href="assets/inter-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="fixed-header">
+    <div class="fixed-header-inner">
+        <header class="header">
+          <a class="logo" href="#" aria-label="Rus Travel — главная">Rus<span>Travel</span></a>
+          <nav class="navigation" aria-label="Основное меню">
+            <a href="#routes">Маршруты</a>
+            <a href="#how-it-works">Как это работает?</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#faq">FAQ</a>
+          </nav>
+          <a class="login" href="#login">Войти</a>
+          <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><span></span></button>
+        </header>
+        <nav class="menu" id="menu" aria-label="Раскрытое меню" hidden><a href="#routes">Маршруты</a><a href="#how-it-works">Как это работает?</a><a href="#reviews">Отзывы</a><a href="#faq">FAQ</a></nav>
+    </div>
+  </div>
+  <main>
+    <section class="hero" aria-label="Планирование путешествий">
+      <div class="scene">
+        <!-- Исходное видео. Замените файл assets/hero.mp4 для смены фона. -->
+        <video class="background" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+          <source src="assets/hero.mp4" type="video/mp4">
+        </video>
+        <!-- SVG предоставлены автором: их размытие и прозрачность сохранены. -->
+        <div class="light-effects" aria-hidden="true">
+          <img class="top-shade" src="assets/top-shade.svg" alt="">
+          <img class="background-glow" src="assets/background-glow.svg" alt="">
+        </div>
+
+        <h1 class="headline"><span>Смотри новые направления,</span><span>планируй маршруты и бронируй</span><span>поездки в одном месте</span></h1>
+        <!-- Передние блики перекрывают буквы по краям заголовка, как в макете. -->
+        <div class="sunlight-foreground" aria-hidden="true">
+          <div class="sunlight-cluster sunlight-cluster--left">
+            <img class="sun-circle sun-circle--left-edge" src="assets/sun-circle-1.svg" alt="">
+            <img class="sun-circle sun-circle--left-c" src="assets/sun-circle-2.svg" alt="">
+            <img class="sun-circle sun-circle--left-top" src="assets/sun-circle-2.svg" alt="">
+            <img class="sun-circle sun-circle--left-word" src="assets/sun-circle-2.svg" alt="">
+            <img class="sun-circle sun-circle--left-low" src="assets/sun-circle-1.svg" alt="">
+          </div>
+          <div class="sunlight-cluster sunlight-cluster--right">
+            <img class="sun-circle sun-circle--right-top" src="assets/sun-circle-1.svg" alt="">
+            <img class="sun-circle sun-circle--right-word" src="assets/sun-circle-2.svg" alt="">
+            <img class="sun-circle sun-circle--right-bottom" src="assets/sun-circle-2.svg" alt="">
+            <img class="sun-circle sun-circle--right-edge" src="assets/sun-circle-2.svg" alt="">
+            <img class="sun-circle sun-circle--right-companion" src="assets/sun-circle-1.svg" alt="">
+            <img class="sun-circle sun-circle--right-high" src="assets/sun-circle-1.svg" alt="">
+          </div>
+        </div>
+        <form class="search" id="trip-search" aria-label="Параметры поездки">
+          <div class="search-fields">
+            <label class="field field-from"><input name="from" placeholder="Откуда" aria-label="Откуда" required></label>
+            <label class="field field-to"><input name="to" placeholder="Куда" aria-label="Куда" required></label>
+            <label class="field field-date"><span>Когда</span><input type="date" name="departure" aria-label="Дата отправления" required></label>
+            <label class="field field-date"><span>Обратно</span><input type="date" name="return" aria-label="Дата возвращения"></label>
+            <div class="field field-passengers"><div><select name="passengers" aria-label="Количество пассажиров"><option value="1">1 пассажир</option><option value="2">2 пассажира</option><option value="3">3 пассажира</option><option value="4">4 пассажира</option><option value="5">5 пассажиров</option><option value="6">6 пассажиров</option></select><span class="travel-class">Эконом</span></div><svg class="chevron" width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5h10L6 7z" fill="#757575"/></svg></div>
+          </div>
+          <button class="submit" type="submit">Рассчитать поездку</button>
+        </form>
+        <a class="scroll" href="#routes">Листай <svg width="12" height="15" viewBox="0 0 12 15" fill="none" aria-hidden="true"><path d="M6 1v11M2 8l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <!-- Меню использует имеющиеся в макете ссылки без добавления новых элементов. -->
+
+      </div>
+    </section>
+    <section class="intro" aria-labelledby="intro-title">
+      <svg class="intro-orbits" viewBox="0 0 1440 848" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="orbit-edge-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".36" stop-color="white"/><stop offset=".58" stop-color="white"/><stop offset=".78" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+          <mask id="orbit-streak-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="848"><rect x="0" y="0" width="1440" height="848" fill="url(#orbit-edge-fade)"/></mask>
+          <linearGradient id="orbit-orange" gradientUnits="userSpaceOnUse" x1="0" y1="463" x2="0" y2="578"><stop offset="0" stop-color="#ff881e" stop-opacity="0"/><stop offset=".8" stop-color="#ff881e"/></linearGradient>
+          <linearGradient id="orbit-blue" gradientUnits="userSpaceOnUse" x1="0" y1="463" x2="0" y2="578"><stop offset="0" stop-color="#476bff" stop-opacity="0"/><stop offset=".7" stop-color="#476bff"/></linearGradient>
+          <linearGradient id="orbit-yellow" gradientUnits="userSpaceOnUse" x1="0" y1="463" x2="0" y2="578"><stop offset="0" stop-color="#c8cf00"/><stop offset="1" stop-color="#c8cf00" stop-opacity="0"/></linearGradient>
+        </defs>
+        <g class="orbit-tracks">
+          <image href="assets/orbit-outer.svg" x="55" y="-201" width="1328" height="1328" />
+          <image href="assets/orbit-middle.svg" x="146" y="-110" width="1147" height="1147" />
+          <image href="assets/orbit-inner.svg" x="251" y="-5" width="937" height="937" />
+        </g>
+        <g class="orbit-streaks" fill="none" mask="url(#orbit-streak-mask)">
+          <circle class="orbit-streak orbit-streak--inner-orange" cx="719.5" cy="463.5" r="468.5" />
+          <circle class="orbit-streak orbit-streak--inner-blue" cx="719.5" cy="463.5" r="468.5" />
+          <circle class="orbit-streak orbit-streak--middle" cx="719.5" cy="463.5" r="573.5" />
+          <circle class="orbit-streak orbit-streak--outer-orange" cx="719" cy="463" r="664" />
+          <circle class="orbit-streak orbit-streak--outer-yellow" cx="719" cy="463" r="664" />
+          <circle class="orbit-streak orbit-streak--extra-blue" cx="719.5" cy="463.5" r="573.5" />
+          <circle class="orbit-streak orbit-streak--extra-orange" cx="719.5" cy="463.5" r="468.5" />
+          <circle class="orbit-streak orbit-streak--extra-yellow" cx="719" cy="463" r="664" />
+        </g>
+      </svg>
+      <div class="intro-content">
+        <h2 id="intro-title" class="reveal-heading"><span class="reveal-line">Мы поможем найти место</span> <span class="reveal-line">и организовать поездку от и до</span></h2>
+        <p class="intro-subheading">быстро, качественно и надежно</p>
+        <a class="intro-button" href="#routes">Смотреть маршруты <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="partners" aria-label="Партнёры: РЖД, Победа, Ozon Travel, Аэрофлот">
+        <div class="partners-track" aria-hidden="true">
+          <img src="assets/partners.svg" alt="">
+          <img src="assets/partners.svg" alt="">
+        </div>
+      </div>
+    </section>
+    <section class="destinations" id="routes" aria-labelledby="destinations-title">
+      <h2 id="destinations-title">Куда отправимся?</h2>
+      <div class="destination-stack">
+        <article class="destination-card destination-card--dagestan">
+          <div class="destination-card-content"><h3>Дагестан: выше облаков</h3><p class="destination-route">Махачкала — Сулакский каньон — Гуниб</p><p class="destination-description">Увидьте величественные горы, бирюзовые реки и старинные аулы. Познакомьтесь с культурой Кавказа и его знаменитым гостеприимством.</p><div class="destination-tags"><span>Природа и приключения</span><span>5 дней</span></div><div class="destination-price">18 000–28 000 ₽</div></div>
+        </article>
+        <article class="destination-card destination-card--karelia">
+          <div class="destination-card-content"><h3>Карелия: северная сказка</h3><p class="destination-route">Сортавала — Рускеала — Ладожские шхеры</p><p class="destination-description">Откройте красоту северной природы: мраморные каньоны, прозрачные озёра и вековые леса. Три дня вдали от городской суеты среди живописных пейзажей Карелии</p><div class="destination-tags"><span>Природа и приключения</span><span>3 дня</span></div><div class="destination-price">12 000–20 000 ₽</div></div>
+        </article>
+        <article class="destination-card destination-card--pskov">
+          <div class="destination-card-content"><h3>Тайны древней Руси <span class="destination-badge">Топ-10</span></h3><p class="destination-route">Псков — Изборск — Печоры</p><p class="destination-description">Откройте бескрайние калмыцкие степи, познакомьтесь с культурой кочевых народов и буддийскими традициями. Три дня среди необычных пейзажей и древних обычаев.</p><div class="destination-tags"><span>История и культура</span><span>3 дня</span></div><div class="destination-price">10 000–17 000 ₽</div></div>
+        </article>
+        <article class="destination-card destination-card--steppe">
+          <div class="destination-card-content"><h3>По следам кочевников</h3><p class="destination-route">Элиста — калмыцкие степи</p><p class="destination-description">Отправьтесь в путешествие по бескрайним степям Калмыкии, посетите буддийские храмы Элисты и познакомьтесь с наследием кочевых народов. Откройте Россию с непривычной стороны.</p><div class="destination-tags"><span>Необычные места</span><span>3 дня</span></div><div class="destination-price">11 000–19 000 ₽</div></div>
+        </article>
+        <article class="destination-card destination-card--mari">
+          <div class="destination-card-content"><h3>Марий Эл: другой мир</h3><p class="destination-route">Йошкар-Ола — Козьмодемьянск — Шереметевский замок</p><p class="destination-description">Необычная архитектура, старинные замки и традиции марийского народа. Откройте удивительный регион в самом сердце России</p><div class="destination-tags"><span>Необычные места</span><span>3 дня</span></div><div class="destination-price">9 000–15 000 ₽</div></div>
+        </article>
+      </div>
+      <div class="catalog-controls" aria-label="Переключение направлений">
+        <button type="button" class="catalog-prev" aria-label="Предыдущее направление">←</button>
+        <button type="button" class="catalog-next" aria-label="Следующее направление">→</button>
+      </div>
+    </section>
+    <section class="trip-planning" id="how-it-works" aria-labelledby="trip-planning-title">
+      <svg class="trip-orbits" viewBox="0 0 1440 848" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <image href="assets/orbit-outer.svg" x="55" y="-201" width="1328" height="1328" />
+        <image href="assets/orbit-middle.svg" x="146" y="-110" width="1147" height="1147" />
+        <image href="assets/orbit-inner.svg" x="251" y="-5" width="937" height="937" />
+      </svg>
+      <div class="trip-planning-content">
+      <img class="trip-icon trip-icon--green" src="assets/icongreen.svg" alt="" aria-hidden="true">
+      <img class="trip-icon trip-icon--red" src="assets/iconred.svg" alt="" aria-hidden="true">
+        <h2 id="trip-planning-title" class="reveal-heading"><span class="reveal-line">Мы поможем рассчитать стоимость вашего</span> <span class="reveal-line">путешествия с учётом ваших предпочтений,</span> <span class="reveal-line">бюджета и желаемых впечатлений</span></h2>
+        <a class="trip-planning-button" href="#trip-search">Опробовать</a>
+      </div>
+    </section>
+    <section class="video-reviews" id="reviews" aria-label="Видео путешественников">
+      <div class="video-reviews-grid">
+        <article class="video-review" tabindex="0" aria-label="Суздаль: видео путешественника">
+          <video class="video-review-media" src="assets/review-suzdal.mp4" muted loop playsinline preload="metadata"></video>
+          <div class="video-review-heading"><h3>Суздаль</h3><p>из блога Максима @maxutka</p></div>
+          <p class="video-review-views">20,367 просмотров</p>
+          <div class="video-review-detail"><p>Откройте Суздаль: старинные улочки, храмы и атмосферу древнего города.</p><a href="#trip-search">Приобрести тур</a></div>
+        </article>
+        <article class="video-review" tabindex="0" aria-label="Владимир: видео путешественника">
+          <video class="video-review-media" src="assets/review-vladimir.mp4" muted loop playsinline preload="metadata"></video>
+          <div class="video-review-heading"><h3>Владимир</h3><p>из блога Киры @kirwsr</p></div>
+          <p class="video-review-views">20,385 просмотров</p>
+          <div class="video-review-detail"><p>Город-музей под открытым небом, где белокаменное зодчество встречается с уютом тихих улочек. Отличный старт для путешествия по Золотому кольцу</p><a href="#trip-search">Приобрести тур</a></div>
+        </article>
+        <article class="video-review" tabindex="0" aria-label="Иваново: видео путешественника">
+          <video class="video-review-media" src="assets/review-ivanovo.mp4" muted loop playsinline preload="metadata"></video>
+          <div class="video-review-heading"><h3>Иваново</h3><p>из блога Александры @whispering_wisteria</p></div>
+          <p class="video-review-views">9,270 просмотров</p>
+          <div class="video-review-detail"><p>Познакомьтесь с Ивановом, его текстильной историей и яркими местами.</p><a href="#trip-search">Приобрести тур</a></div>
+        </article>
+        <article class="video-review" tabindex="0" aria-label="Калининград: видео путешественника">
+          <video class="video-review-media" src="assets/review-vyborg.mp4" muted loop playsinline preload="metadata"></video>
+          <div class="video-review-heading"><h3>Калининград</h3><p>из блога Кристины @Chrisstiiie</p></div>
+          <p class="video-review-views">5,235 просмотров</p>
+          <div class="video-review-detail"><p>Прогуляйтесь по Калининграду и откройте его набережные, старинные улицы и архитектуру.</p><a href="#trip-search">Приобрести тур</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="travel-stats" aria-label="RusTravel в цифрах">
+      <div class="travel-stat"><div class="stat-value" data-target="50000" data-suffix="+">50 000+</div><h2>Путешествий спланировано</h2><p>Тысячи маршрутов по России —<br>от популярных городов<br>до неизведанных уголков страны.</p></div>
+      <div class="travel-stat"><div class="stat-value" data-target="120" data-suffix="+">120+</div><h2>Направлений по России</h2><p>Открывайте новые города,<br>природные достопримечательности<br>и необычные маршруты.</p></div>
+      <div class="travel-stat"><div class="stat-value" data-target="4.9" data-suffix=" ★">4,9 ★</div><h2>Средняя оценка</h2><p>Нас выбирают за удобное<br>планирование, интересные<br>маршруты и яркие впечатления.</p></div>
+    </section>
+    <section class="traveler-reviews" aria-labelledby="traveler-reviews-title">
+      <svg class="traveler-orbits" viewBox="0 0 1440 848" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+        <image href="assets/orbit-outer.svg" x="55" y="-201" width="1328" height="1328"/><image href="assets/orbit-middle.svg" x="146" y="-110" width="1147" height="1147"/><image href="assets/orbit-inner.svg" x="251" y="-5" width="937" height="937"/>
+        <g class="review-star review-star--left-outer"><text x="128" y="275">★</text></g><g class="review-star review-star--left-inner"><text x="269" y="105">★</text></g><g class="review-star review-star--right-inner"><text x="1120" y="105">★</text></g><g class="review-star review-star--right-outer"><text x="1260" y="275">★</text></g>
+      </svg>
+      <header class="traveler-reviews-heading"><h2 id="traveler-reviews-title">Что думают путешественники</h2><p>Более 30тыс. человек уже попробовали RusTravel и оценили, <br>насколько удобно с его помощью планировать поездки</p></header>
+      <div class="traveler-review-grid">
+        <article class="traveler-review-card"><div class="traveler-review-author"><img src="assets/1 девушка.svg" alt=""><div><h3>Ирина Петрова</h3><span>irivaris@mail.ru</span></div></div><p>Очень удобно, что билеты, жильё и экскурсии можно подобрать в одном месте. Больше не нужно между десятком сайтов выбирать</p><div class="traveler-rating" aria-label="5 из 5">★★★★★</div><footer>Тур «Тайны древней Руси»<small>20.11.2026</small></footer></article>
+        <div class="traveler-review-photo"><img src="assets/1 отзыв.svg" alt=""></div>
+        <article class="traveler-review-card"><div class="traveler-review-author"><img src="assets/вторая девушка.png" alt=""><div><h3>Анастасия</h3><span>hastushka20@mail.ru</span></div></div><p>Искали, куда поехать на выходные, и случайно открыли для себя Суздаль. Отличный вариант, когда хочется сменить обстановку без долгого планирования</p><div class="traveler-rating" aria-label="5 из 5">★★★★★</div><footer>Тур «Суздаль вне времени»<small>18.09.2026</small></footer></article>
+        <div class="traveler-review-photo"><img src="assets/второй отзыв.svg" alt=""></div>
+        <article class="traveler-review-card"><div class="traveler-review-author"><img src="assets/третья девушка.png" alt=""><div><h3>Софья Знайт</h3><span>hastushka20@mail.ru</span></div></div><p>Влюбилась в атмосферу Балтики! Особенно запомнились прогулки у моря в Зеленоградске. За несколько дней удалось увидеть столько нового и по-настоящему отдохнуть</p><div class="traveler-rating" aria-label="5 из 5">★★★★★</div><footer>Тур «Калининград рядом»<small>18.09.2026</small></footer></article>
+        <div class="traveler-review-photo"><img src="assets/трерий .svg" alt=""></div>
+      </div>
+      <a class="traveler-reviews-more" href="#reviews">Смотреть больше отзывов</a>
+    </section>
+    <section class="faq-section" id="faq" aria-label="Частые вопросы">
+      <div class="faq-panel">
+        <div class="faq-list">
+          <details class="faq-item"><summary>Как спланировать путешествие?</summary><p>Выберите направление, укажите даты и бюджет. Мы поможем подобрать маршрут, жильё и интересные места для вашей поездки.</p></details>
+          <details class="faq-item"><summary>Можно ли забронировать всё в одном месте?</summary><p>Выберите подходящий маршрут и укажите параметры поездки, чтобы перейти к её планированию.</p></details>
+          <details class="faq-item"><summary>Как рассчитывается стоимость поездки?</summary><p>Стоимость зависит от направления, дат, количества путешественников и выбранных вариантов поездки.</p></details>
+          <details class="faq-item"><summary>Можно ли изменить или отменить бронирование?</summary><p>Возможность изменения и отмены зависит от условий выбранного предложения.</p></details>
+          <details class="faq-item"><summary>Можно ли путешествовать с небольшим бюджетом?</summary><p>Да, можно подобрать направление и варианты поездки с учётом вашего бюджета.</p></details>
+          <details class="faq-item"><summary>Как связаться с поддержкой?</summary><p>Напишите нам на <a href="mailto:rustravelsupport@mail.ru">rustravelsupport@mail.ru</a> — мы поможем с вашим вопросом.</p></details>
+        </div>
+        <div class="faq-app">
+          <h2>Открывайте новые места<br>и бронируйте всё необходимое<br>в одном приложении и сайте</h2>
+          <div class="faq-store-badges"><img src="assets/Download_on_the_App_Store_Badge_RU_RGB_blk 1.svg" alt="Загрузите в App Store"><img src="assets/image 4.svg" alt="Доступно в Google Play"></div>
+          <img class="faq-qr" src="assets/код.svg" alt="QR-код">
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-column"><h2>О сервисе</h2><a href="#how-it-works">О нас</a><a href="#how-it-works">Как это работает</a><a href="#how-it-works">Наши преимущества</a><span>Партнёрам</span><a href="mailto:rustravelsupport@mail.ru">Контакты</a></div>
+      <div class="footer-column"><h2>Путешествия</h2><a href="#routes">Популярные направления</a><a href="#routes">Необычные места</a><a href="#routes">Готовые маршруты</a><a href="#routes">Туры и экскурсии</a><a href="#routes">Идеи для путешествий</a></div>
+      <div class="footer-column"><h2>Помощь</h2><a href="#faq">Частые вопросы</a><a href="#faq">Как забронировать</a><a href="#faq">Оплата и возврат</a><a href="mailto:rustravelsupport@mail.ru">Поддержка</a><a href="mailto:rustravelsupport@mail.ru">Обратная связь</a></div>
+      <div class="footer-column"><h2>Бронирование</h2><a href="#trip-search">Авиабилеты</a><a href="#trip-search">Ж/д билеты</a><a href="#trip-search">Отели и жильё</a><a href="#trip-search">Экскурсии</a><span>Мои бронирования</span></div>
+      <div class="footer-social"><a href="mailto:rustravelsupport@mail.ru" aria-label="Написать на почту"><img src="assets/лого.svg" alt=""></a><img src="assets/Logo 1.svg" alt="Telegram"><img src="assets/VK_logo_Black_40x40 1.svg" alt="ВКонтакте"></div>
+    </div>
+    <div class="footer-brand">Rus Travel<span>© 2026 RusTravel</span></div>
+    <div class="footer-bottom"><span>Политика конфиденциальности · Пользовательское соглашение · Учебный проект</span><span>Куратор: Антон Колчеанцев</span><span>Студент: Перова Кира</span></div>
+  </footer>
+</body>
+</html>

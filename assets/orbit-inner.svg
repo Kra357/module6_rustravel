@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="937" height="937" viewBox="0 0 937 937" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Ellipse 36 (Stroke)" d="M935.589 468.5C935.589 210.534 726.466 1.41114 468.5 1.41114C210.534 1.41114 1.41114 210.534 1.41114 468.5C1.41114 726.466 210.534 935.589 468.5 935.589V937C209.755 937 0 727.245 0 468.5C0 209.755 209.755 0 468.5 0C727.245 0 937 209.755 937 468.5C937 727.245 727.245 937 468.5 937V935.589C726.466 935.589 935.589 726.466 935.589 468.5Z" fill="url(#paint0_linear_0_4)" fill-opacity="0.08"/>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="468.5" y1="53.6235" x2="468.5" y2="862.209" gradientUnits="userSpaceOnUse">
+<stop offset="0.0144231" stop-color="#737373" stop-opacity="0"/>
+<stop offset="0.235577" stop-color="#737373"/>
+<stop offset="1" stop-color="#D9D9D9" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
