@@ -864,3 +864,12 @@ html[data-compare="true"] :is(.sun-circle, .sunlight-cluster) { animation: none;
 @media (max-width: 700px) { .hero { position: sticky; top: var(--hero-stick-top, 0px); } }
 @media (max-width: 700px) { .top-shade { top: -30px; min-height: 0; height: auto; } }
 @media (max-width: 700px) { .search-fields :is(input, select, .field-date > span, .travel-class) { font-family: 'Inter Tight', Inter, sans-serif; font-weight: 300; } }
+
+@media (max-width: 700px) {
+  .intro-button, .trip-planning-button, .submit, .intro-subheading,
+  .search-fields :is(input, select, .field-date > span, .travel-class),
+  .destination-description, .video-review-heading p, .video-review-views,
+  .video-review-detail p, .travel-stat p, .traveler-reviews-heading p,
+  .traveler-review-card p, .traveler-review-card small, .traveler-review-card span,
+  .faq-item p, .footer-column :is(a, span), .footer-brand span, .footer-bottom { font-weight: 400; }
+}
